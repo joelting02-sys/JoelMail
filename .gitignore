@@ -1,0 +1,11 @@
+/target/
+*.exe
+*.dll
+.env
+.env.*
+!.env.example
+/data/
+*.log
+*.db
+*.db-shm
+*.db-wal

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="jm-bg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#272D3B"/>
+      <stop offset="55%" stop-color="#1A1E28"/>
+      <stop offset="100%" stop-color="#12151D"/>
+    </linearGradient>
+    <radialGradient id="jm-glow" cx="76%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#3B6CF5" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#2553D6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#12151D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jm-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="jm-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F7DFF"/>
+      <stop offset="100%" stop-color="#2553D6"/>
+    </linearGradient>
+    <linearGradient id="jm-white" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF3FF"/>
+    </linearGradient>
+    <filter id="jm-shadow" x="-15%" y="-15%" width="135%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#080B14" flood-opacity="0.44"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Graphite Midnight Squircle Base -->
+  <rect x="64" y="64" width="896" height="896" rx="224" fill="url(#jm-bg)"/>
+  <rect x="64" y="64" width="896" height="896" rx="224" fill="url(#jm-glow)"/>
+  <rect x="68" y="68" width="888" height="888" rx="220" fill="none" stroke="url(#jm-rim)" stroke-width="6"/>
+
+  <!-- Back Cobalt Card (Offset Layered Motif matching JoelHub & JoelVDL) -->
+  <rect x="336" y="256" width="444" height="332" rx="72" fill="url(#jm-blue)" filter="url(#jm-shadow)"/>
+  <rect x="340" y="260" width="436" height="324" rx="68" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="4"/>
+
+  <!-- Front Porcelain Envelope Card -->
+  <g filter="url(#jm-shadow)">
+    <rect x="240" y="388" width="484" height="372" rx="76" fill="url(#jm-white)"/>
+    <!-- Crisp Cobalt Envelope Flap V-Fold -->
+    <path d="M 326 498 L 482 612 L 638 498" fill="none" stroke="url(#jm-blue)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Subtle Inner Envelope Bottom Wing Lines -->
+    <path d="M 326 672 L 418 594" fill="none" stroke="#CBD7FA" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 638 672 L 546 594" fill="none" stroke="#CBD7FA" stroke-width="20" stroke-linecap="round"/>
+  </g>
+</svg>
